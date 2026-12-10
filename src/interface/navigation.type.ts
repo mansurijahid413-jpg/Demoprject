@@ -31,6 +31,7 @@ export type TAuthStack = {
     countryCode: string;
     phoneNumber: string;
   };
+    SuccessScreen: undefined;
 };
 
 /* -------------------------------------------------------------------------- */
